@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "atlassian"
+  },
+  "jobs": {
+    "25998": {
+      "first_seen": 1796856000.332959,
+      "posted": "",
+      "title": "Data Engineer, 2027 Graduate U.S",
+      "job_id": "25998",
+      "url": "https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job"
+    },
+    "26272": {
+      "first_seen": 1796856000.332961,
+      "posted": "",
+      "title": "Data Engineer Intern, 2027 Summer U.S.",
+      "job_id": "26272",
+      "url": "https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job"
+    },
+    "25999": {
+      "first_seen": 1796856000.332961,
+      "posted": "",
+      "title": "Machine Learning Engineer, 2027 Graduate U.S.",
+      "job_id": "25999",
+      "url": "https://campus-americas.icims.com/jobs/25999/machine-learning-engineer%2c-2027-graduate-u.s./job"
+    },
+    "25997": {
+      "first_seen": 1796856000.332961,
+      "posted": "",
+      "title": "Security Engineer, 2027 Graduate U.S.",
+      "job_id": "25997",
+      "url": "https://campus-americas.icims.com/jobs/25997/security-engineer%2c-2027-graduate-u.s./job"
+    },
+    "26267": {
+      "first_seen": 1796856000.332962,
+      "posted": "",
+      "title": "Security Engineer Intern, 2027 Summer U.S.",
+      "job_id": "26267",
+      "url": "https://campus-americas.icims.com/jobs/26267/security-engineer-intern%2c-2027-summer-u.s./job"
+    },
+    "25813": {
+      "first_seen": 1796856000.332962,
+      "posted": "",
+      "title": "Software Engineer, 2027 Graduate U.S.",
+      "job_id": "25813",
+      "url": "https://campus-americas.icims.com/jobs/25813/software-engineer%2c-2027-graduate-u.s./job"
+    },
+    "31101": {
+      "first_seen": 1796856000.332963,
+      "posted": "",
+      "title": "Full Stack Software Engineer (Multiple Positions)",
+      "job_id": "31101",
+      "url": "https://careers-americas.icims.com/jobs/31101/full-stack-software-engineer-%28multiple-positions%29/job"
+    },
+    "27536": {
+      "first_seen": 1796856000.332963,
+      "posted": "",
+      "title": "Infrastructure Engineer, DX",
+      "job_id": "27536",
+      "url": "https://careers-americas.icims.com/jobs/27536/infrastructure-engineer%2c-dx/job"
+    },
+    "31201": {
+      "first_seen": 1796856000.332963,
+      "posted": "",
+      "title": "Machine Learning Engineer - Core Machine Learning",
+      "job_id": "31201",
+      "url": "https://careers-americas.icims.com/jobs/31201/machine-learning-engineer---core-machine-learning/job"
+    },
+    "31200": {
+      "first_seen": 1796856000.3329642,
+      "posted": "",
+      "title": "Machine Learning System Engineer \u2013 Central AI",
+      "job_id": "31200",
+      "url": "https://careers-americas.icims.com/jobs/31200/machine-learning-system-engineer-%e2%80%93-central-ai-/job"
+    }
+  }
+}

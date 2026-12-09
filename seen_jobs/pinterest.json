@@ -1,0 +1,71 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "pinterest"
+  },
+  "jobs": {
+    "8213988": {
+      "first_seen": 1796855998.52099,
+      "posted": "2026-09-18",
+      "title": "Data Analytics Engineer II",
+      "job_id": "8213988",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
+    },
+    "6121450": {
+      "first_seen": 1796855998.520991,
+      "posted": "2024-07-24",
+      "title": "Machine Learning Engineer, Core Engineering",
+      "job_id": "6121450",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450"
+    },
+    "6121543": {
+      "first_seen": 1796855998.520992,
+      "posted": "2024-07-23",
+      "title": "Machine Learning Engineer, EPD Ads",
+      "job_id": "6121543",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543"
+    },
+    "7473497": {
+      "first_seen": 1796855998.520992,
+      "posted": "2025-12-22",
+      "title": "Machine Learning Engineer II, Core Engineering",
+      "job_id": "7473497",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7473497"
+    },
+    "7697137": {
+      "first_seen": 1796855998.520992,
+      "posted": "2026-03-10",
+      "title": "Machine Learning Engineer II, Responsible AI",
+      "job_id": "7697137",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137"
+    },
+    "7987854": {
+      "first_seen": 1796855998.520993,
+      "posted": "2026-06-10",
+      "title": "Software Engineer II, Android",
+      "job_id": "7987854",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987854"
+    },
+    "8227344": {
+      "first_seen": 1796855998.520993,
+      "posted": "2026-10-05",
+      "title": "Software Engineer II, EPD Ads",
+      "job_id": "8227344",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344"
+    },
+    "8138039": {
+      "first_seen": 1796855998.520994,
+      "posted": "2026-10-01",
+      "title": "Software Engineering Intern 2027 (Toronto)",
+      "job_id": "8138039",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039"
+    },
+    "8443043": {
+      "first_seen": 1796855998.520994,
+      "posted": "2026-12-07",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "job_id": "8443043",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043"
+    }
+  }
+}

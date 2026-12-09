@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "datadog"
+  },
+  "jobs": {
+    "8139662": {
+      "first_seen": 1796855996.5343308,
+      "posted": "2026-08-18",
+      "title": "Developer Advocate - Service Management",
+      "job_id": "8139662",
+      "url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662"
+    },
+    "8051616": {
+      "first_seen": 1796855996.534333,
+      "posted": "2026-07-14",
+      "title": "Engineering Compensation Partner",
+      "job_id": "8051616",
+      "url": "https://careers.datadoghq.com/detail/8051616/?gh_jid=8051616"
+    }
+  }
+}

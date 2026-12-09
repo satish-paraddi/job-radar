@@ -6,7 +6,7 @@ on:
       companies:
         description: Comma-separated company slugs to seed into seen_jobs/
         required: false
-        default: apple,amazon,cvs,cvs_wd,goldman-sachs,google,lyft,meta,microsoft,salesforce,uber,stripe,paypal,nvidia,servicenow,doordash,capital-one,qualcomm,adobe
+        default: apple,amazon,goldman-sachs,google,lyft,meta,microsoft,salesforce,uber,stripe,paypal,nvidia,servicenow,doordash,qualcomm,adobe,datadog,mongodb,squarespace,etsy,peloton,spotify,instacart,pinterest,snowflake,cloudflare,okta,twilio,atlassian
 
 permissions:
   contents: write
@@ -38,7 +38,14 @@ jobs:
           key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
 
       - name: Install Playwright Chromium
-        run: python -m playwright install chromium --with-deps
+        # apt mirrors on GitHub runners occasionally fail DNS lookups; retry before failing the run.
+        run: |
+          for attempt in 1 2 3; do
+            sudo apt-get update -q && python -m playwright install chromium --with-deps && exit 0
+            echo "Playwright install failed (attempt $attempt/3), retrying in 20s..."
+            sleep 20
+          done
+          exit 1
 
       - name: Run full scraper
         id: run_full_scraper

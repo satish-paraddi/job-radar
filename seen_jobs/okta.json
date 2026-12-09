@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "okta"
+  },
+  "jobs": {
+    "8210915": {
+      "first_seen": 1796855999.928745,
+      "posted": "2026-09-21",
+      "title": "Senior Software Engineer (TS/SCI)",
+      "job_id": "8210915",
+      "url": "https://www.okta.com/company/careers/opportunity/8210915?gh_jid=8210915"
+    },
+    "8097489": {
+      "first_seen": 1796855999.928746,
+      "posted": "2026-07-31",
+      "title": "Staff Site Reliability Engineer, Federal (TS/SCI)",
+      "job_id": "8097489",
+      "url": "https://www.okta.com/company/careers/opportunity/8097489?gh_jid=8097489"
+    },
+    "7575679": {
+      "first_seen": 1796855999.928746,
+      "posted": "2026-02-03",
+      "title": "Staff  Site Reliability Engineer, Networking w/ active TS/SCI",
+      "job_id": "7575679",
+      "url": "https://www.okta.com/company/careers/opportunity/7575679?gh_jid=7575679"
+    },
+    "8210784": {
+      "first_seen": 1796855999.928746,
+      "posted": "2026-09-18",
+      "title": "Staff Software Engineer (TS/SCI)",
+      "job_id": "8210784",
+      "url": "https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784"
+    }
+  }
+}

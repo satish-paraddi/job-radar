@@ -8,7 +8,7 @@ on:
       companies:
         description: Comma-separated company slugs to scrape
         required: false
-        default: amazon,apple,google,meta,lyft,salesforce,goldman-sachs,cvs,cvs_wd,uber,microsoft,stripe,paypal,nvidia,servicenow,doordash,capital-one,qualcomm,adobe
+        default: amazon,apple,google,meta,lyft,salesforce,goldman-sachs,uber,microsoft,stripe,paypal,nvidia,servicenow,doordash,qualcomm,adobe,datadog,mongodb,squarespace,etsy,peloton,spotify,instacart,pinterest,snowflake,cloudflare,okta,twilio,atlassian
 
 permissions:
   contents: write
@@ -44,7 +44,14 @@ jobs:
           key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
 
       - name: Install Playwright Chromium
-        run: python -m playwright install chromium --with-deps
+        # apt mirrors on GitHub runners occasionally fail DNS lookups; retry before failing the run.
+        run: |
+          for attempt in 1 2 3; do
+            sudo apt-get update -q && python -m playwright install chromium --with-deps && exit 0
+            echo "Playwright install failed (attempt $attempt/3), retrying in 20s..."
+            sleep 20
+          done
+          exit 1
 
       - name: Run scraper
         id: run_scraper
@@ -52,7 +59,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          COMPANIES: ${{ inputs.companies || 'amazon,apple,google,meta,lyft,salesforce,goldman-sachs,cvs,cvs_wd,uber,microsoft,stripe,paypal,nvidia,servicenow,doordash,capital-one,qualcomm,adobe' }}
+          COMPANIES: ${{ inputs.companies || 'amazon,apple,google,meta,lyft,salesforce,goldman-sachs,uber,microsoft,stripe,paypal,nvidia,servicenow,doordash,qualcomm,adobe,datadog,mongodb,squarespace,etsy,peloton,spotify,instacart,pinterest,snowflake,cloudflare,okta,twilio,atlassian' }}
         run: python scraper.py
 
       - name: Upload scraper diagnostics

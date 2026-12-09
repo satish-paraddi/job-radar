@@ -7,22 +7,21 @@ A fully automated job-board monitor that scrapes career pages across 10 major te
 
 ## Features
 
-- **19 companies out of the box** — Adobe, Amazon, Apple, Capital One, CVS Health (two adapters), DoorDash, Goldman Sachs, Google, Lyft, Meta, Microsoft, NVIDIA, PayPal, Qualcomm, Salesforce, ServiceNow, Stripe, and Uber
+- **29 companies out of the box** — Adobe, Amazon, Apple, Atlassian, Cloudflare, Datadog, DoorDash, Etsy, Goldman Sachs, Google, Instacart, Lyft, Meta, Microsoft, MongoDB, NVIDIA, Okta, PayPal, Peloton, Pinterest, Qualcomm, Salesforce, ServiceNow, Snowflake, Spotify, Squarespace, Stripe, Twilio, and Uber
 - **Headless browser scraping** — Playwright + Chromium handles JS-heavy career pages and interactive pagination without brittle DOM hacks
 - **Smart deduplication** — each company keeps its own `seen_jobs/<slug>.json` state file; jobs are tracked by stable ID so alerts never repeat
 - **Real-time Telegram alerts** — richly-formatted notifications include title, team, location, post date, role ID, and a direct link to apply
 - **Two scrape modes** — a fast *regular* scrape that alerts on new-since-last-run jobs, and a *full scrape* that seeds the seen-jobs state without sending alerts
 - **Title filtering** — configurable keyword and phrase blocklists per company strip intern/contract roles you don't care about
-- **Plug-in adapter architecture** — adding a new company is a single file that implements `CompanyDefinition`; companies on Workday, Greenhouse, SmartRecruiters or Eightfold need only a few lines of config (see `companies/adapters/`)
+- **Plug-in adapter architecture** — adding a new company is a single file that implements `CompanyDefinition`; companies on Workday, Greenhouse, Lever, Ashby, SmartRecruiters or Eightfold need only a few lines of config (see `companies/adapters/`)
 - **GitHub Actions CI/CD** — both workflows commit updated state back to the repo, cache the Playwright browser binary, and handle concurrent run conflicts with `git pull --rebase`
 
 ## Supported Companies
 
 | Slug | Company | Scrape Strategy |
 |------|---------|----------------|
-| `amazon` | Amazon | HTML parser |
+| `amazon` | Amazon | Amazon A to Z search API |
 | `apple` | Apple | HTML parser |
-| `cvs` | CVS Health | HTML parser |
 | `goldman-sachs` | Goldman Sachs | GraphQL API (`roleSearch`) |
 | `google` | Google | `AF_initDataCallback` JSON payload |
 | `lyft` | Lyft | CareerPuck public API |
@@ -31,13 +30,25 @@ A fully automated job-board monitor that scrapes career pages across 10 major te
 | `salesforce` | Salesforce | Workday API adapter |
 | `uber` | Uber | jobs.uber.com API (`/api/jobs/search/`, via browser session) |
 | `adobe` | Adobe | Workday API adapter |
-| `capital-one` | Capital One | Workday API adapter |
 | `doordash` | DoorDash | Greenhouse API adapter |
 | `nvidia` | NVIDIA | Workday API adapter |
 | `paypal` | PayPal | Eightfold API adapter |
 | `qualcomm` | Qualcomm | Eightfold API adapter |
-| `servicenow` | ServiceNow | SmartRecruiters API adapter |
+| `servicenow` | ServiceNow | careers.servicenow.com HTML parser |
 | `stripe` | Stripe | Greenhouse API adapter |
+| `atlassian` | Atlassian | Careers listings JSON endpoint |
+| `cloudflare` | Cloudflare | Greenhouse API adapter |
+| `datadog` | Datadog | Greenhouse API adapter |
+| `etsy` | Etsy | careers.etsy.com HTML parser |
+| `instacart` | Instacart | Greenhouse API adapter |
+| `mongodb` | MongoDB | Greenhouse API adapter |
+| `okta` | Okta | Greenhouse API adapter |
+| `peloton` | Peloton | Greenhouse API adapter |
+| `pinterest` | Pinterest | Greenhouse API adapter |
+| `snowflake` | Snowflake | Ashby API adapter |
+| `spotify` | Spotify | Lever API adapter |
+| `squarespace` | Squarespace | Greenhouse API adapter |
+| `twilio` | Twilio | Greenhouse API adapter |
 
 ## How It Works
 
@@ -122,7 +133,7 @@ That's it — the scraper, state manager, and notifier pick it up automatically.
 ```
 faang-jobs-notifier/
 ├── companies/          # One file per company + shared base + registry
-│   └── adapters/       # Reusable Workday / Greenhouse / SmartRecruiters / Eightfold scrapers
+│   └── adapters/       # Reusable Workday / Greenhouse / Lever / Ashby / SmartRecruiters / Eightfold scrapers
 ├── seen_jobs/          # Persisted job-ID state, one JSON file per company
 ├── scraper.py          # Entry point: incremental scrape + Telegram alerts
 ├── full_scrape.py      # Entry point: seed seen_jobs without sending alerts

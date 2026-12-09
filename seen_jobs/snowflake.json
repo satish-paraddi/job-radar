@@ -1,0 +1,134 @@
+{
+  "_meta": {
+    "version": 3,
+    "company": "snowflake"
+  },
+  "jobs": {
+    "db1375f0-ea5d-404a-b640-259f94dbc995": {
+      "first_seen": 1796855998.8387442,
+      "posted": "2026-07-28",
+      "title": "Software Engineer - Database Engineering",
+      "job_id": "db1375f0-ea5d-404a-b640-259f94dbc995",
+      "url": "https://jobs.ashbyhq.com/snowflake/db1375f0-ea5d-404a-b640-259f94dbc995"
+    },
+    "3eb872af-0ab1-4986-8f72-e7321fcd1538": {
+      "first_seen": 1796855998.838746,
+      "posted": "2026-02-06",
+      "title": "Software Engineer - Backend",
+      "job_id": "3eb872af-0ab1-4986-8f72-e7321fcd1538",
+      "url": "https://jobs.ashbyhq.com/snowflake/3eb872af-0ab1-4986-8f72-e7321fcd1538"
+    },
+    "2a928b93-a5d4-4285-a92c-032fb389faa2": {
+      "first_seen": 1796855998.8387468,
+      "posted": "2026-09-29",
+      "title": "Software Engineer - SnowConvert AI",
+      "job_id": "2a928b93-a5d4-4285-a92c-032fb389faa2",
+      "url": "https://jobs.ashbyhq.com/snowflake/2a928b93-a5d4-4285-a92c-032fb389faa2"
+    },
+    "073c91f2-0758-4544-9297-3f48a81fb04d": {
+      "first_seen": 1796855998.8387468,
+      "posted": "2026-05-27",
+      "title": "Software Engineer (AI-Native), Database Engineering",
+      "job_id": "073c91f2-0758-4544-9297-3f48a81fb04d",
+      "url": "https://jobs.ashbyhq.com/snowflake/073c91f2-0758-4544-9297-3f48a81fb04d"
+    },
+    "c777f6ca-09f5-477c-80d9-39d5e677de83": {
+      "first_seen": 1796855998.838748,
+      "posted": "2026-12-07",
+      "title": "Software Engineer - Cortex Tools",
+      "job_id": "c777f6ca-09f5-477c-80d9-39d5e677de83",
+      "url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83"
+    },
+    "a51a1e30-94ec-4550-b39f-90ef328dfa87": {
+      "first_seen": 1796855998.838749,
+      "posted": "2026-09-15",
+      "title": "Fullstack Engineer - Marketplace",
+      "job_id": "a51a1e30-94ec-4550-b39f-90ef328dfa87",
+      "url": "https://jobs.ashbyhq.com/snowflake/a51a1e30-94ec-4550-b39f-90ef328dfa87"
+    },
+    "0feab5e1-6c73-4fe6-818f-22abfc064c14": {
+      "first_seen": 1796855998.838749,
+      "posted": "2026-12-09",
+      "title": "Senio Software Engineer",
+      "job_id": "0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14"
+    },
+    "55e9aa63-e7b6-43b7-9ca7-8cc398dbbb00": {
+      "first_seen": 1796855998.83875,
+      "posted": "2026-09-17",
+      "title": "Intermediate/ Senior Software Engineer - Cortex LLM Training Platform",
+      "job_id": "55e9aa63-e7b6-43b7-9ca7-8cc398dbbb00",
+      "url": "https://jobs.ashbyhq.com/snowflake/55e9aa63-e7b6-43b7-9ca7-8cc398dbbb00"
+    },
+    "6e96b818-2350-4601-8bdd-7ddd6c4a5f6d": {
+      "first_seen": 1796855998.83875,
+      "posted": "2026-09-25",
+      "title": "Software Engineer - Postgres",
+      "job_id": "6e96b818-2350-4601-8bdd-7ddd6c4a5f6d",
+      "url": "https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d"
+    },
+    "b3fab313-f31f-44b6-8c32-222084f93259": {
+      "first_seen": 1796855998.838751,
+      "posted": "2026-09-29",
+      "title": "Frontend Software Engineer\u2013 Cortex AI Apps",
+      "job_id": "b3fab313-f31f-44b6-8c32-222084f93259",
+      "url": "https://jobs.ashbyhq.com/snowflake/b3fab313-f31f-44b6-8c32-222084f93259"
+    },
+    "16d130a1-4014-4458-829f-ea2ba48d366d": {
+      "first_seen": 1796855998.838751,
+      "posted": "2026-09-30",
+      "title": "Software Engineer \u2013 Mobile Team",
+      "job_id": "16d130a1-4014-4458-829f-ea2ba48d366d",
+      "url": "https://jobs.ashbyhq.com/snowflake/16d130a1-4014-4458-829f-ea2ba48d366d"
+    },
+    "50618cb1-bd34-4b5b-99b1-dd51a4a3c457": {
+      "first_seen": 1796855998.838752,
+      "posted": "2026-12-09",
+      "title": "Software Development Engineer",
+      "job_id": "50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "url": "https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457"
+    },
+    "88a70f56-834d-44d4-add8-e36b739e5495": {
+      "first_seen": 1796855998.838752,
+      "posted": "2026-10-16",
+      "title": "Incident Response Engineer (West Coast)",
+      "job_id": "88a70f56-834d-44d4-add8-e36b739e5495",
+      "url": "https://jobs.ashbyhq.com/snowflake/88a70f56-834d-44d4-add8-e36b739e5495"
+    },
+    "e56587dc-dc46-43e5-a93e-94d479fdb754": {
+      "first_seen": 1796855998.838753,
+      "posted": "2026-10-23",
+      "title": "Software Engineer-CXE - Frontier Engineering",
+      "job_id": "e56587dc-dc46-43e5-a93e-94d479fdb754",
+      "url": "https://jobs.ashbyhq.com/snowflake/e56587dc-dc46-43e5-a93e-94d479fdb754"
+    },
+    "2cdae7d2-7886-4739-b9fe-3b3565ba65d1": {
+      "first_seen": 1796855998.838753,
+      "posted": "2026-12-08",
+      "title": "Senior Forward Deployed Engineer - AI/ML",
+      "job_id": "2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
+      "url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1"
+    },
+    "2887def2-f6d8-44fb-b6c4-976329de7d5f": {
+      "first_seen": 1796855998.838753,
+      "posted": "2026-10-30",
+      "title": "Software Engineer - Trust & Platform Security",
+      "job_id": "2887def2-f6d8-44fb-b6c4-976329de7d5f",
+      "url": "https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f"
+    },
+    "d699971b-0c25-48e4-8733-7e8bd2328536": {
+      "first_seen": 1796855998.838754,
+      "posted": "2026-11-12",
+      "title": "Software Engineer, Identity & Access Management",
+      "job_id": "d699971b-0c25-48e4-8733-7e8bd2328536",
+      "url": "https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536"
+    },
+    "588be0e2-889d-4324-a72a-48fc0b1d9594": {
+      "first_seen": 1796855998.838754,
+      "posted": "2026-11-30",
+      "title": "Software Engineer \u2014 Engineering Systems, Continuous Integration",
+      "job_id": "588be0e2-889d-4324-a72a-48fc0b1d9594",
+      "url": "https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594"
+    }
+  }
+}
