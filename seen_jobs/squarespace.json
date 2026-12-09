@@ -3,5 +3,34 @@
     "version": 3,
     "company": "squarespace"
   },
-  "jobs": {}
+  "jobs": {
+    "8372277": {
+      "first_seen": 1796857453.7643604,
+      "posted": "2026-12-09",
+      "title": "Senior Security Engineer",
+      "job_id": "8372277",
+      "url": "http://www.squarespace.com/about/careers?gh_jid=8372277"
+    },
+    "8413807": {
+      "first_seen": 1796857453.7643645,
+      "posted": "2026-12-09",
+      "title": "Staff Product Manager, Internal Developer Experience",
+      "job_id": "8413807",
+      "url": "http://www.squarespace.com/about/careers?gh_jid=8413807"
+    },
+    "8392750": {
+      "first_seen": 1796857453.7643661,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Backend (Communications Platform)",
+      "job_id": "8392750",
+      "url": "http://www.squarespace.com/about/careers?gh_jid=8392750"
+    },
+    "8392753": {
+      "first_seen": 1796857453.7643673,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Revenue Systems",
+      "job_id": "8392753",
+      "url": "http://www.squarespace.com/about/careers?gh_jid=8392753"
+    }
+  }
 }

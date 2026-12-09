@@ -164,6 +164,937 @@
       "title": "Voice AI Senior Staff Machine Learning Engineer - Remote/Hybrid",
       "job_id": "jbr0001523",
       "url": "https://careers.servicenow.com/jobs/jbr0001523/voice-ai-senior-staff-machine-learning-engineer-remotehybrid/"
+    },
+    "jbr0003969": {
+      "first_seen": 1796857431.31394,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Machine Learning Engineer - Machine Learning",
+      "job_id": "jbr0003969",
+      "url": "https://careers.servicenow.com/jobs/jbr0003969/senior-staff-machine-learning-engineer-machine-learning/"
+    },
+    "jbr0004675": {
+      "first_seen": 1796857431.313944,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer - Machine Learning, Search Platform",
+      "job_id": "jbr0004675",
+      "url": "https://careers.servicenow.com/jobs/jbr0004675/staff-machine-learning-engineer-machine-learning-search-platform/"
+    },
+    "jbr0003916": {
+      "first_seen": 1796857431.3139453,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer",
+      "job_id": "jbr0003916",
+      "url": "https://careers.servicenow.com/jobs/jbr0003916/staff-software-engineer/"
+    },
+    "jbr0004055": {
+      "first_seen": 1796857431.313947,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer - Software",
+      "job_id": "jbr0004055",
+      "url": "https://careers.servicenow.com/jobs/jbr0004055/sr-software-engineer-software/"
+    },
+    "jbr0004074": {
+      "first_seen": 1796857431.3139482,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer, Agent Eval Platform",
+      "job_id": "jbr0004074",
+      "url": "https://careers.servicenow.com/jobs/jbr0004074/senior-staff-software-engineer-agent-eval-platform/"
+    },
+    "jbr0002710": {
+      "first_seen": 1796857431.3139493,
+      "posted": "2026-12-09",
+      "title": "Director of Engineering \u2013 ServiceNow Core Platform",
+      "job_id": "jbr0002710",
+      "url": "https://careers.servicenow.com/jobs/jbr0002710/director-of-engineering-servicenow-core-platform/"
+    },
+    "jbr0003913": {
+      "first_seen": 1796857431.3139505,
+      "posted": "2026-12-09",
+      "title": "Forward Deployed Solution Engineer \u2013 Applied AI FDE",
+      "job_id": "jbr0003913",
+      "url": "https://careers.servicenow.com/jobs/jbr0003913/forward-deployed-solution-engineer-applied-ai-fde/"
+    },
+    "jbr0002593": {
+      "first_seen": 1796857431.3139515,
+      "posted": "2026-12-09",
+      "title": "Forward Deployed Solution Engineer \u2013 Applied\u202fAI FDE",
+      "job_id": "jbr0002593",
+      "url": "https://careers.servicenow.com/jobs/jbr0002593/forward-deployed-solution-engineer-applied-ai-fde/"
+    },
+    "jbr0002275": {
+      "first_seen": 1796857431.3139524,
+      "posted": "2026-12-09",
+      "title": "Staff Inbound Product Manager - Agentic AI EmployeeWorks",
+      "job_id": "jbr0002275",
+      "url": "https://careers.servicenow.com/jobs/jbr0002275/staff-inbound-product-manager-agentic-ai-employeeworks/"
+    },
+    "jbr0002238": {
+      "first_seen": 1796857431.3139536,
+      "posted": "2026-12-09",
+      "title": "Principal Inbound Product Manager - MoveWorks - Enterprise Search Platform",
+      "job_id": "jbr0002238",
+      "url": "https://careers.servicenow.com/jobs/jbr0002238/principal-inbound-product-manager-moveworks-enterprise-search-platform/"
+    },
+    "jbr0001883": {
+      "first_seen": 1796857431.3139548,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer - Ai",
+      "job_id": "jbr0001883",
+      "url": "https://careers.servicenow.com/jobs/jbr0001883/principal-software-engineer-ai/"
+    },
+    "jbr0001866": {
+      "first_seen": 1796857431.3139558,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer & Architect, Cyber Defense Engineering",
+      "job_id": "jbr0001866",
+      "url": "https://careers.servicenow.com/jobs/jbr0001866/principal-software-engineer-architect-cyber-defense-engineering/"
+    },
+    "jbr0001590": {
+      "first_seen": 1796857431.3139577,
+      "posted": "2026-12-09",
+      "title": "Sr. Staff Product Manager, AI-Native IT Service Management",
+      "job_id": "jbr0001590",
+      "url": "https://careers.servicenow.com/jobs/jbr0001590/sr-staff-product-manager-ai-native-it-service-management/"
+    },
+    "jbr0001834": {
+      "first_seen": 1796857431.3139586,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer - Platform Security",
+      "job_id": "jbr0001834",
+      "url": "https://careers.servicenow.com/jobs/jbr0001834/staff-software-engineer-platform-security/"
+    },
+    "jbr0001888": {
+      "first_seen": 1796857431.3139598,
+      "posted": "2026-12-09",
+      "title": "Senior Manager, Partner Product Enablement & Advocacy",
+      "job_id": "jbr0001888",
+      "url": "https://careers.servicenow.com/jobs/jbr0001888/senior-manager-partner-product-enablement-advocacy/"
+    },
+    "jbr0001661": {
+      "first_seen": 1796857431.3139613,
+      "posted": "2026-12-09",
+      "title": "Staff FinOps Analyst",
+      "job_id": "jbr0001661",
+      "url": "https://careers.servicenow.com/jobs/jbr0001661/staff-finops-analyst/"
+    },
+    "jbr0001785": {
+      "first_seen": 1796857431.313963,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer",
+      "job_id": "jbr0001785",
+      "url": "https://careers.servicenow.com/jobs/jbr0001785/principal-software-engineer/"
+    },
+    "jbr0001159": {
+      "first_seen": 1796857431.3139644,
+      "posted": "2026-12-09",
+      "title": "Staff Technical Product Manager, Autonomous Workforce",
+      "job_id": "jbr0001159",
+      "url": "https://careers.servicenow.com/jobs/jbr0001159/staff-technical-product-manager-autonomous-workforce/"
+    },
+    "jbr0001045": {
+      "first_seen": 1796857431.3139656,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer \u2013 Compute Engineering",
+      "job_id": "jbr0001045",
+      "url": "https://careers.servicenow.com/jobs/jbr0001045/senior-software-engineer-compute-engineering/"
+    },
+    "jbr0001031": {
+      "first_seen": 1796857431.313967,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer \u2013 Compute Engineering",
+      "job_id": "jbr0001031",
+      "url": "https://careers.servicenow.com/jobs/jbr0001031/senior-staff-software-engineer-compute-engineering/"
+    },
+    "jbr0001220": {
+      "first_seen": 1796857431.3139694,
+      "posted": "2026-12-09",
+      "title": "Distinguished Platform Engineer",
+      "job_id": "jbr0001220",
+      "url": "https://careers.servicenow.com/jobs/jbr0001220/distinguished-platform-engineer/"
+    },
+    "jbr0002965": {
+      "first_seen": 1796857431.3139708,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer",
+      "job_id": "jbr0002965",
+      "url": "https://careers.servicenow.com/jobs/jbr0002965/sr-software-engineer/"
+    },
+    "jbr0003823": {
+      "first_seen": 1796857431.3139718,
+      "posted": "2026-12-09",
+      "title": "Senior Staff\u00a0Application Engineer",
+      "job_id": "jbr0003823",
+      "url": "https://careers.servicenow.com/jobs/jbr0003823/senior-staff-application-engineer/"
+    },
+    "jbr0002512": {
+      "first_seen": 1796857431.3139727,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Search Infrastructure - Moveworks",
+      "job_id": "jbr0002512",
+      "url": "https://careers.servicenow.com/jobs/jbr0002512/senior-software-engineer-search-infrastructure-moveworks/"
+    },
+    "jbr0003711": {
+      "first_seen": 1796857431.313974,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer, AI-Native Engineering - Flow",
+      "job_id": "jbr0003711",
+      "url": "https://careers.servicenow.com/jobs/jbr0003711/senior-staff-software-engineer-ai-native-engineering-flow/"
+    },
+    "jbr0003052": {
+      "first_seen": 1796857431.313975,
+      "posted": "2026-12-09",
+      "title": "Sr Staff Software Engineer",
+      "job_id": "jbr0003052",
+      "url": "https://careers.servicenow.com/jobs/jbr0003052/sr-staff-software-engineer/"
+    },
+    "jbr0003028": {
+      "first_seen": 1796857431.3139763,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer",
+      "job_id": "jbr0003028",
+      "url": "https://careers.servicenow.com/jobs/jbr0003028/staff-software-engineer/"
+    },
+    "jbr0003234": {
+      "first_seen": 1796857431.313977,
+      "posted": "2026-12-09",
+      "title": "Sr Inbound Product Manager Intern (MBA Summer 2027)",
+      "job_id": "jbr0003234",
+      "url": "https://careers.servicenow.com/jobs/jbr0003234/sr-inbound-product-manager-intern-mba-summer-2027/"
+    },
+    "jbr0003229": {
+      "first_seen": 1796857431.3139784,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Engineer, Intelligent Orchestration",
+      "job_id": "jbr0003229",
+      "url": "https://careers.servicenow.com/jobs/jbr0003229/senior-staff-engineer-intelligent-orchestration/"
+    },
+    "jbr0003134": {
+      "first_seen": 1796857431.3139796,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer",
+      "job_id": "jbr0003134",
+      "url": "https://careers.servicenow.com/jobs/jbr0003134/sr-software-engineer/"
+    },
+    "jbr0003702": {
+      "first_seen": 1796857431.3141558,
+      "posted": "2026-12-09",
+      "title": "Engineering Manager, DevOps - Moveworks",
+      "job_id": "jbr0003702",
+      "url": "https://careers.servicenow.com/jobs/jbr0003702/engineering-manager-devops-moveworks/"
+    },
+    "jbr0003541": {
+      "first_seen": 1796857431.3141568,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, AI-Native Engineering - Flow",
+      "job_id": "jbr0003541",
+      "url": "https://careers.servicenow.com/jobs/jbr0003541/staff-software-engineer-ai-native-engineering-flow/"
+    },
+    "jbr0003832": {
+      "first_seen": 1796857431.314158,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer",
+      "job_id": "jbr0003832",
+      "url": "https://careers.servicenow.com/jobs/jbr0003832/senior-staff-software-engineer/"
+    },
+    "jbr0003279": {
+      "first_seen": 1796857431.3141594,
+      "posted": "2026-12-09",
+      "title": "Senior Machine Learning Engineer",
+      "job_id": "jbr0003279",
+      "url": "https://careers.servicenow.com/jobs/jbr0003279/senior-machine-learning-engineer/"
+    },
+    "jbr0003284": {
+      "first_seen": 1796857431.3141603,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer",
+      "job_id": "jbr0003284",
+      "url": "https://careers.servicenow.com/jobs/jbr0003284/principal-software-engineer/"
+    },
+    "jbr0003045": {
+      "first_seen": 1796857431.314161,
+      "posted": "2026-12-09",
+      "title": "Sr Outbound Product Manager Intern (MBA Summer 2027)",
+      "job_id": "jbr0003045",
+      "url": "https://careers.servicenow.com/jobs/jbr0003045/sr-outbound-product-manager-intern-mba-summer-2027/"
+    },
+    "jbr0003612": {
+      "first_seen": 1796857431.3141623,
+      "posted": "2026-12-09",
+      "title": "Senior Staff DevOps Engineer - Flow",
+      "job_id": "jbr0003612",
+      "url": "https://careers.servicenow.com/jobs/jbr0003612/senior-staff-devops-engineer-flow/"
+    },
+    "jbr0003690": {
+      "first_seen": 1796857431.314163,
+      "posted": "2026-12-09",
+      "title": "Staff Reliability Engineer - Veza",
+      "job_id": "jbr0003690",
+      "url": "https://careers.servicenow.com/jobs/jbr0003690/staff-reliability-engineer-veza/"
+    },
+    "jbr0002664": {
+      "first_seen": 1796857431.314164,
+      "posted": "2026-12-09",
+      "title": "Staff\u00a0Application Engineer",
+      "job_id": "jbr0002664",
+      "url": "https://careers.servicenow.com/jobs/jbr0002664/staff-application-engineer/"
+    },
+    "jbr0003657": {
+      "first_seen": 1796857431.3141646,
+      "posted": "2026-12-09",
+      "title": "Senior Reliability Engineer - Veza",
+      "job_id": "jbr0003657",
+      "url": "https://careers.servicenow.com/jobs/jbr0003657/senior-reliability-engineer-veza/"
+    },
+    "jbr0003759": {
+      "first_seen": 1796857431.3141656,
+      "posted": "2026-12-09",
+      "title": "Sr Staff Software Engineer",
+      "job_id": "jbr0003759",
+      "url": "https://careers.servicenow.com/jobs/jbr0003759/sr-staff-software-engineer/"
+    },
+    "jbr0002857": {
+      "first_seen": 1796857431.3141665,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Developer Experience - Moveworks",
+      "job_id": "jbr0002857",
+      "url": "https://careers.servicenow.com/jobs/jbr0002857/senior-software-engineer-developer-experience-moveworks/"
+    },
+    "jbr0002998": {
+      "first_seen": 1796857431.3141675,
+      "posted": "2026-12-09",
+      "title": "Senior\u00a0Application Engineer",
+      "job_id": "jbr0002998",
+      "url": "https://careers.servicenow.com/jobs/jbr0002998/senior-application-engineer/"
+    },
+    "jbr0003647": {
+      "first_seen": 1796857431.3141692,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer, Performance (Tech Lead) - Veza",
+      "job_id": "jbr0003647",
+      "url": "https://careers.servicenow.com/jobs/jbr0003647/senior-staff-software-engineer-performance-tech-lead-veza/"
+    },
+    "jbr0003304": {
+      "first_seen": 1796857431.31417,
+      "posted": "2026-12-09",
+      "title": "Inbound Product Manager (Masters Summer 2027)",
+      "job_id": "jbr0003304",
+      "url": "https://careers.servicenow.com/jobs/jbr0003304/inbound-product-manager-masters-summer-2027/"
+    },
+    "jbr0003670": {
+      "first_seen": 1796857431.3141708,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Forward Deployed Engineer - Flow",
+      "job_id": "jbr0003670",
+      "url": "https://careers.servicenow.com/jobs/jbr0003670/senior-staff-forward-deployed-engineer-flow/"
+    },
+    "jbr0003451": {
+      "first_seen": 1796857431.3141716,
+      "posted": "2026-12-09",
+      "title": "Sr Manager, Demo Engineering - CPQ team",
+      "job_id": "jbr0003451",
+      "url": "https://careers.servicenow.com/jobs/jbr0003451/sr-manager-demo-engineering-cpq-team/"
+    },
+    "jbr0002862": {
+      "first_seen": 1796857431.3141725,
+      "posted": "2026-12-09",
+      "title": "Staff Data Platform Software Engineer",
+      "job_id": "jbr0002862",
+      "url": "https://careers.servicenow.com/jobs/jbr0002862/staff-data-platform-software-engineer/"
+    },
+    "jbr0003476": {
+      "first_seen": 1796857431.3141737,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "jbr0003476",
+      "url": "https://careers.servicenow.com/jobs/jbr0003476/staff-machine-learning-engineer/"
+    },
+    "jbr0002859": {
+      "first_seen": 1796857431.3141747,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer",
+      "job_id": "jbr0002859",
+      "url": "https://careers.servicenow.com/jobs/jbr0002859/sr-software-engineer/"
+    },
+    "jbr0002967": {
+      "first_seen": 1796857431.3141756,
+      "posted": "2026-12-09",
+      "title": "Senior Manager, Machine Learning Engineering Mgmt",
+      "job_id": "jbr0002967",
+      "url": "https://careers.servicenow.com/jobs/jbr0002967/senior-manager-machine-learning-engineering-mgmt/"
+    },
+    "jbr0002554": {
+      "first_seen": 1796857431.3141763,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer",
+      "job_id": "jbr0002554",
+      "url": "https://careers.servicenow.com/jobs/jbr0002554/senior-software-engineer/"
+    },
+    "jbr0003082": {
+      "first_seen": 1796857431.3141775,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer",
+      "job_id": "jbr0003082",
+      "url": "https://careers.servicenow.com/jobs/jbr0003082/senior-staff-software-engineer/"
+    },
+    "jbr0003837": {
+      "first_seen": 1796857431.314178,
+      "posted": "2026-12-09",
+      "title": "Inbound Product Manager",
+      "job_id": "jbr0003837",
+      "url": "https://careers.servicenow.com/jobs/jbr0003837/inbound-product-manager/"
+    },
+    "jbr0003275": {
+      "first_seen": 1796857431.3141792,
+      "posted": "2026-12-09",
+      "title": "Forward Deployed Solution Engineer Intern (Masters Summer 2027)",
+      "job_id": "jbr0003275",
+      "url": "https://careers.servicenow.com/jobs/jbr0003275/forward-deployed-solution-engineer-intern-masters-summer-2027/"
+    },
+    "jbr0001712": {
+      "first_seen": 1796857431.31418,
+      "posted": "2026-12-09",
+      "title": "Senior Staff AI-Native DevOps Engineer",
+      "job_id": "jbr0001712",
+      "url": "https://careers.servicenow.com/jobs/jbr0001712/senior-staff-ai-native-devops-engineer/"
+    },
+    "jbr0001433": {
+      "first_seen": 1796857431.3141806,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer",
+      "job_id": "jbr0001433",
+      "url": "https://careers.servicenow.com/jobs/jbr0001433/principal-software-engineer/"
+    },
+    "jbr0001467": {
+      "first_seen": 1796857431.3141813,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer-Voice Connectivity",
+      "job_id": "jbr0001467",
+      "url": "https://careers.servicenow.com/jobs/jbr0001467/staff-software-engineer-voice-connectivity/"
+    },
+    "jbr0002200": {
+      "first_seen": 1796857431.3141828,
+      "posted": "2026-12-09",
+      "title": "Principal Inbound Product Manager - AI Experience",
+      "job_id": "jbr0002200",
+      "url": "https://careers.servicenow.com/jobs/jbr0002200/principal-inbound-product-manager-ai-experience/"
+    },
+    "jbr0001577": {
+      "first_seen": 1796857431.3141837,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Technical Program Manager, Vulnerability, Configuration & Attack Surface Management",
+      "job_id": "jbr0001577",
+      "url": "https://careers.servicenow.com/jobs/jbr0001577/senior-staff-technical-program-manager-vulnerability-configuration-attack-surface-management/"
+    },
+    "jbr0001255": {
+      "first_seen": 1796857431.3141847,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Agentic Platform - Moveworks",
+      "job_id": "jbr0001255",
+      "url": "https://careers.servicenow.com/jobs/jbr0001255/senior-software-engineer-agentic-platform-moveworks/"
+    },
+    "jbr0001186": {
+      "first_seen": 1796857431.3141854,
+      "posted": "2026-12-09",
+      "title": "Director of Engineering, HR Service Delivery",
+      "job_id": "jbr0001186",
+      "url": "https://careers.servicenow.com/jobs/jbr0001186/director-of-engineering-hr-service-delivery/"
+    },
+    "jbr0001478": {
+      "first_seen": 1796857431.3141866,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer - VoIP Infrastructure",
+      "job_id": "jbr0001478",
+      "url": "https://careers.servicenow.com/jobs/jbr0001478/staff-machine-learning-engineer-voip-infrastructure/"
+    },
+    "jbr0001770": {
+      "first_seen": 1796857431.3141887,
+      "posted": "2026-12-09",
+      "title": "Senior Machine Learning Engineer, Agent Eval Platform",
+      "job_id": "jbr0001770",
+      "url": "https://careers.servicenow.com/jobs/jbr0001770/senior-machine-learning-engineer-agent-eval-platform/"
+    },
+    "jbr0002015": {
+      "first_seen": 1796857431.31419,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Inbound Product Manager - Agentic AI Platform - Moveworks",
+      "job_id": "jbr0002015",
+      "url": "https://careers.servicenow.com/jobs/jbr0002015/senior-staff-inbound-product-manager-agentic-ai-platform-moveworks/"
+    },
+    "jbr0002113": {
+      "first_seen": 1796857431.3141909,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Machine Learning Engineer, Agentic Application",
+      "job_id": "jbr0002113",
+      "url": "https://careers.servicenow.com/jobs/jbr0002113/senior-staff-machine-learning-engineer-agentic-application/"
+    },
+    "jbr0002372": {
+      "first_seen": 1796857431.3141918,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer - Agent Identity Security - Veza",
+      "job_id": "jbr0002372",
+      "url": "https://careers.servicenow.com/jobs/jbr0002372/sr-software-engineer-agent-identity-security-veza/"
+    },
+    "jbr0001516": {
+      "first_seen": 1796857431.3141925,
+      "posted": "2026-12-09",
+      "title": "Staff AI Engineer, Agentic AI Harness & Quality - Moveworks",
+      "job_id": "jbr0001516",
+      "url": "https://careers.servicenow.com/jobs/jbr0001516/staff-ai-engineer-agentic-ai-harness-quality-moveworks/"
+    },
+    "jbr0001966": {
+      "first_seen": 1796857431.3141937,
+      "posted": "2026-12-09",
+      "title": "Senior Director, Product  Unified Security and Exposure Management",
+      "job_id": "jbr0001966",
+      "url": "https://careers.servicenow.com/jobs/jbr0001966/senior-director-product-unified-security-and-exposure-management/"
+    },
+    "jbr0001583": {
+      "first_seen": 1796857431.3141944,
+      "posted": "2026-12-09",
+      "title": "Senior Reliability Engineer - Veza",
+      "job_id": "jbr0001583",
+      "url": "https://careers.servicenow.com/jobs/jbr0001583/senior-reliability-engineer-veza/"
+    },
+    "jbr0001157": {
+      "first_seen": 1796857431.3141956,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer, Agentic App Platform",
+      "job_id": "jbr0001157",
+      "url": "https://careers.servicenow.com/jobs/jbr0001157/staff-machine-learning-engineer-agentic-app-platform/"
+    },
+    "jbr0002153": {
+      "first_seen": 1796857431.3141966,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Agentic Search Infrastructure Engineer - Moveworks",
+      "job_id": "jbr0002153",
+      "url": "https://careers.servicenow.com/jobs/jbr0002153/senior-staff-agentic-search-infrastructure-engineer-moveworks/"
+    },
+    "jbr0001324": {
+      "first_seen": 1796857431.3141973,
+      "posted": "2026-12-09",
+      "title": "Senior Director Product Analytics",
+      "job_id": "jbr0001324",
+      "url": "https://careers.servicenow.com/jobs/jbr0001324/senior-director-product-analytics/"
+    },
+    "jbr0001818": {
+      "first_seen": 1796857431.314198,
+      "posted": "2026-12-09",
+      "title": "Principal  Product Success Manager",
+      "job_id": "jbr0001818",
+      "url": "https://careers.servicenow.com/jobs/jbr0001818/principal-product-success-manager/"
+    },
+    "jbr0002174": {
+      "first_seen": 1796857431.3141987,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Platform Engineer - Federal",
+      "job_id": "jbr0002174",
+      "url": "https://careers.servicenow.com/jobs/jbr0002174/senior-staff-platform-engineer-federal/"
+    },
+    "jbr0002022": {
+      "first_seen": 1796857431.3141994,
+      "posted": "2026-12-09",
+      "title": "Staff Data Platform Software Engineer - Persistence",
+      "job_id": "jbr0002022",
+      "url": "https://careers.servicenow.com/jobs/jbr0002022/staff-data-platform-software-engineer-persistence/"
+    },
+    "jbr0001988": {
+      "first_seen": 1796857431.3142009,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Agentic Systems - Moveworks",
+      "job_id": "jbr0001988",
+      "url": "https://careers.servicenow.com/jobs/jbr0001988/senior-software-engineer-agentic-systems-moveworks/"
+    },
+    "jbr0001554": {
+      "first_seen": 1796857431.3142018,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer- Agentic AI - Federal",
+      "job_id": "jbr0001554",
+      "url": "https://careers.servicenow.com/jobs/jbr0001554/staff-software-engineer-agentic-ai-federal/"
+    },
+    "jbr0001141": {
+      "first_seen": 1796857431.3142025,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Agentic AI Harness & Quality - Moveworks",
+      "job_id": "jbr0001141",
+      "url": "https://careers.servicenow.com/jobs/jbr0001141/staff-software-engineer-agentic-ai-harness-quality-moveworks/"
+    },
+    "jbr0001214": {
+      "first_seen": 1796857431.3142035,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Inbound Product Manager",
+      "job_id": "jbr0001214",
+      "url": "https://careers.servicenow.com/jobs/jbr0001214/senior-staff-inbound-product-manager/"
+    },
+    "jbr0002138": {
+      "first_seen": 1796857431.3142045,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer, Developer Experience \u2014 Moveworks",
+      "job_id": "jbr0002138",
+      "url": "https://careers.servicenow.com/jobs/jbr0002138/senior-staff-software-engineer-developer-experience-moveworks/"
+    },
+    "jbr0002437": {
+      "first_seen": 1796857431.3142054,
+      "posted": "2026-12-09",
+      "title": "Tech Lead, Agentic AI Product - Moveworks",
+      "job_id": "jbr0002437",
+      "url": "https://careers.servicenow.com/jobs/jbr0002437/tech-lead-agentic-ai-product-moveworks/"
+    },
+    "jbr0002057": {
+      "first_seen": 1796857431.3142064,
+      "posted": "2026-12-09",
+      "title": "Senior Inbound Product Manager, CRM Voice AI",
+      "job_id": "jbr0002057",
+      "url": "https://careers.servicenow.com/jobs/jbr0002057/senior-inbound-product-manager-crm-voice-ai/"
+    },
+    "jbr0002267": {
+      "first_seen": 1796857431.3142076,
+      "posted": "2026-12-09",
+      "title": "Senior Research Engineering Scientist",
+      "job_id": "jbr0002267",
+      "url": "https://careers.servicenow.com/jobs/jbr0002267/senior-research-engineering-scientist/"
+    },
+    "jbr0001405": {
+      "first_seen": 1796857431.3142085,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer - Agentic AI",
+      "job_id": "jbr0001405",
+      "url": "https://careers.servicenow.com/jobs/jbr0001405/senior-staff-software-engineer-agentic-ai/"
+    },
+    "jbr0001333": {
+      "first_seen": 1796857431.3142092,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer",
+      "job_id": "jbr0001333",
+      "url": "https://careers.servicenow.com/jobs/jbr0001333/staff-software-engineer/"
+    },
+    "jbr0001295": {
+      "first_seen": 1796857431.3142104,
+      "posted": "2026-12-09",
+      "title": "Sr Staff Inbound Product Manager",
+      "job_id": "jbr0001295",
+      "url": "https://careers.servicenow.com/jobs/jbr0001295/sr-staff-inbound-product-manager/"
+    },
+    "jbr0001389": {
+      "first_seen": 1796857431.3142114,
+      "posted": "2026-12-09",
+      "title": "Principal Inbound Product Manager, CRM Voice AI",
+      "job_id": "jbr0001389",
+      "url": "https://careers.servicenow.com/jobs/jbr0001389/principal-inbound-product-manager-crm-voice-ai/"
+    },
+    "jbr0001937": {
+      "first_seen": 1796857431.314212,
+      "posted": "2026-12-09",
+      "title": "Senior\u00a0Applications\u00a0Development Engineer",
+      "job_id": "jbr0001937",
+      "url": "https://careers.servicenow.com/jobs/jbr0001937/senior-applications-development-engineer/"
+    },
+    "jbr0001814": {
+      "first_seen": 1796857431.314213,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer - Veza",
+      "job_id": "jbr0001814",
+      "url": "https://careers.servicenow.com/jobs/jbr0001814/principal-software-engineer-veza/"
+    },
+    "jbr0002160": {
+      "first_seen": 1796857431.3142142,
+      "posted": "2026-12-09",
+      "title": "Staff Inbound Product Manager - ServiceNow University",
+      "job_id": "jbr0002160",
+      "url": "https://careers.servicenow.com/jobs/jbr0002160/staff-inbound-product-manager-servicenow-university/"
+    },
+    "jbr0001456": {
+      "first_seen": 1796857431.3142152,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Agentic Systems - Moveworks",
+      "job_id": "jbr0001456",
+      "url": "https://careers.servicenow.com/jobs/jbr0001456/staff-software-engineer-agentic-systems-moveworks/"
+    },
+    "jbr0001273": {
+      "first_seen": 1796857431.3142173,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer - AI Search",
+      "job_id": "jbr0001273",
+      "url": "https://careers.servicenow.com/jobs/jbr0001273/staff-software-engineer-ai-search/"
+    },
+    "jbr0001458": {
+      "first_seen": 1796857431.3142183,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer, GAI Search Relevance - Moveworks",
+      "job_id": "jbr0001458",
+      "url": "https://careers.servicenow.com/jobs/jbr0001458/staff-machine-learning-engineer-gai-search-relevance-moveworks/"
+    },
+    "jbr0001192": {
+      "first_seen": 1796857431.3142192,
+      "posted": "2026-12-09",
+      "title": "Sr Staff Software Engineer- Access Security - Veza",
+      "job_id": "jbr0001192",
+      "url": "https://careers.servicenow.com/jobs/jbr0001192/sr-staff-software-engineer-access-security-veza/"
+    },
+    "jbr0002089": {
+      "first_seen": 1796857431.31422,
+      "posted": "2026-12-09",
+      "title": "Sr Staff Software Engineer",
+      "job_id": "jbr0002089",
+      "url": "https://careers.servicenow.com/jobs/jbr0002089/sr-staff-software-engineer/"
+    },
+    "jbr0002398": {
+      "first_seen": 1796857431.3142211,
+      "posted": "2026-12-09",
+      "title": "Senior Technical Architect, Infrastructure and Cloud",
+      "job_id": "jbr0002398",
+      "url": "https://careers.servicenow.com/jobs/jbr0002398/senior-technical-architect-infrastructure-and-cloud/"
+    },
+    "jbr0001718": {
+      "first_seen": 1796857431.314222,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Technical Product Manager, Autonomous Workforce",
+      "job_id": "jbr0001718",
+      "url": "https://careers.servicenow.com/jobs/jbr0001718/senior-staff-technical-product-manager-autonomous-workforce/"
+    },
+    "jbr0002104": {
+      "first_seen": 1796857431.3142233,
+      "posted": "2026-12-09",
+      "title": "Staff Research Scientist",
+      "job_id": "jbr0002104",
+      "url": "https://careers.servicenow.com/jobs/jbr0002104/staff-research-scientist/"
+    },
+    "jbr0002435": {
+      "first_seen": 1796857431.3142245,
+      "posted": "2026-12-09",
+      "title": "Technical Program Manager, Forward Deployed Engineering- Applied AI",
+      "job_id": "jbr0002435",
+      "url": "https://careers.servicenow.com/jobs/jbr0002435/technical-program-manager-forward-deployed-engineering-applied-ai/"
+    },
+    "jbr0002021": {
+      "first_seen": 1796857431.3142254,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Cloud Architect",
+      "job_id": "jbr0002021",
+      "url": "https://careers.servicenow.com/jobs/jbr0002021/senior-staff-cloud-architect/"
+    },
+    "jbr0001983": {
+      "first_seen": 1796857431.3142262,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Machine Learning Engineer",
+      "job_id": "jbr0001983",
+      "url": "https://careers.servicenow.com/jobs/jbr0001983/senior-staff-machine-learning-engineer/"
+    },
+    "jbr0001334": {
+      "first_seen": 1796857431.3142269,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "jbr0001334",
+      "url": "https://careers.servicenow.com/jobs/jbr0001334/staff-machine-learning-engineer/"
+    },
+    "jbr0001582": {
+      "first_seen": 1796857431.314228,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Agent Identity Security - Veza",
+      "job_id": "jbr0001582",
+      "url": "https://careers.servicenow.com/jobs/jbr0001582/staff-software-engineer-agent-identity-security-veza/"
+    },
+    "jbr0001444": {
+      "first_seen": 1796857431.3142288,
+      "posted": "2026-12-09",
+      "title": "Forward Deployed Solution Engineer \u2013 Applied\u202fAI FDE",
+      "job_id": "jbr0001444",
+      "url": "https://careers.servicenow.com/jobs/jbr0001444/forward-deployed-solution-engineer-applied-ai-fde/"
+    },
+    "jbr0001453": {
+      "first_seen": 1796857431.3142297,
+      "posted": "2026-12-09",
+      "title": "Senior Director of Site Reliability Engineering",
+      "job_id": "jbr0001453",
+      "url": "https://careers.servicenow.com/jobs/jbr0001453/senior-director-of-site-reliability-engineering/"
+    },
+    "jbr0001232": {
+      "first_seen": 1796857431.3142316,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer, AI/ML Inference Engineering - Remote/Hybrid",
+      "job_id": "jbr0001232",
+      "url": "https://careers.servicenow.com/jobs/jbr0001232/senior-staff-software-engineer-aiml-inference-engineering-remotehybrid/"
+    },
+    "jbr0002346": {
+      "first_seen": 1796857431.3142326,
+      "posted": "2026-12-09",
+      "title": "Director, Regional Product Management",
+      "job_id": "jbr0002346",
+      "url": "https://careers.servicenow.com/jobs/jbr0002346/director-regional-product-management/"
+    },
+    "jbr0001421": {
+      "first_seen": 1796857431.3142343,
+      "posted": "2026-12-09",
+      "title": "Staff Outbound Product Manager - AI Agentic Platform-Moveworks",
+      "job_id": "jbr0001421",
+      "url": "https://careers.servicenow.com/jobs/jbr0001421/staff-outbound-product-manager-ai-agentic-platform-moveworks/"
+    },
+    "jbr0002333": {
+      "first_seen": 1796857431.3142354,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Platform Engineer - Kubernetes - Federal",
+      "job_id": "jbr0002333",
+      "url": "https://careers.servicenow.com/jobs/jbr0002333/senior-staff-platform-engineer-kubernetes-federal/"
+    },
+    "jbr0001723": {
+      "first_seen": 1796857431.3142364,
+      "posted": "2026-12-09",
+      "title": "Director, Product Innovation - Business Workflows",
+      "job_id": "jbr0001723",
+      "url": "https://careers.servicenow.com/jobs/jbr0001723/director-product-innovation-business-workflows/"
+    },
+    "jbr0002304": {
+      "first_seen": 1796857431.3142374,
+      "posted": "2026-12-09",
+      "title": "Principal Data Platform Software Engineer (Database Operations)",
+      "job_id": "jbr0002304",
+      "url": "https://careers.servicenow.com/jobs/jbr0002304/principal-data-platform-software-engineer-database-operations/"
+    },
+    "jbr0001178": {
+      "first_seen": 1796857431.3142383,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Agentic Systems - Moveworks",
+      "job_id": "jbr0001178",
+      "url": "https://careers.servicenow.com/jobs/jbr0001178/staff-software-engineer-agentic-systems-moveworks/"
+    },
+    "jbr0001704": {
+      "first_seen": 1796857431.3142393,
+      "posted": "2026-12-09",
+      "title": "Principal Software Engineer - Super Intelligence Control Tower (AICT)",
+      "job_id": "jbr0001704",
+      "url": "https://careers.servicenow.com/jobs/jbr0001704/principal-software-engineer-ai-control-tower-aict/"
+    },
+    "jbr0001229": {
+      "first_seen": 1796857431.31424,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Inbound Product Manager - AI Search",
+      "job_id": "jbr0001229",
+      "url": "https://careers.servicenow.com/jobs/jbr0001229/senior-staff-inbound-product-manager-ai-search/"
+    },
+    "jbr0001060": {
+      "first_seen": 1796857431.3142407,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Technical Program Manager - Moveworks",
+      "job_id": "jbr0001060",
+      "url": "https://careers.servicenow.com/jobs/jbr0001060/senior-staff-technical-program-manager-moveworks/"
+    },
+    "jbr0002186": {
+      "first_seen": 1796857431.314242,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, DevOps - Moveworks",
+      "job_id": "jbr0002186",
+      "url": "https://careers.servicenow.com/jobs/jbr0002186/staff-software-engineer-devops-moveworks/"
+    },
+    "jbr0001355": {
+      "first_seen": 1796857431.3142426,
+      "posted": "2026-12-09",
+      "title": "Manager, Software Engineering Omni Channel Management",
+      "job_id": "jbr0001355",
+      "url": "https://careers.servicenow.com/jobs/jbr0001355/manager-software-engineering-omni-channel-management/"
+    },
+    "jbr0001370": {
+      "first_seen": 1796857431.3142433,
+      "posted": "2026-12-09",
+      "title": "Senior Staff AI Security Engineer",
+      "job_id": "jbr0001370",
+      "url": "https://careers.servicenow.com/jobs/jbr0001370/senior-staff-ai-security-engineer/"
+    },
+    "jbr0002324": {
+      "first_seen": 1796857431.314244,
+      "posted": "2026-12-09",
+      "title": "Staff Machine Learning Engineer",
+      "job_id": "jbr0002324",
+      "url": "https://careers.servicenow.com/jobs/jbr0002324/staff-machine-learning-engineer/"
+    },
+    "jbr0001519": {
+      "first_seen": 1796857431.3142452,
+      "posted": "2026-12-09",
+      "title": "Senior Machine Learning Engineer_Linguistics and Speech",
+      "job_id": "jbr0001519",
+      "url": "https://careers.servicenow.com/jobs/jbr0001519/senior-machine-learning-engineer_linguistics-and-speech/"
+    },
+    "jbr0002321": {
+      "first_seen": 1796857431.3142462,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Agentic App Platform - Moveworks",
+      "job_id": "jbr0002321",
+      "url": "https://careers.servicenow.com/jobs/jbr0002321/staff-software-engineer-agentic-app-platform-moveworks/"
+    },
+    "jbr0002210": {
+      "first_seen": 1796857431.3142471,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Agent Eval Platform",
+      "job_id": "jbr0002210",
+      "url": "https://careers.servicenow.com/jobs/jbr0002210/senior-software-engineer-agent-eval-platform/"
+    },
+    "jbr0001629": {
+      "first_seen": 1796857431.314248,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, Agentic AI Harness & Quality - Moveworks",
+      "job_id": "jbr0001629",
+      "url": "https://careers.servicenow.com/jobs/jbr0001629/senior-software-engineer-agentic-ai-harness-quality-moveworks/"
+    },
+    "jbr0001587": {
+      "first_seen": 1796857431.3142493,
+      "posted": "2026-12-09",
+      "title": "Senior Software Engineer, DevOps - Moveworks",
+      "job_id": "jbr0001587",
+      "url": "https://careers.servicenow.com/jobs/jbr0001587/senior-software-engineer-devops-moveworks/"
+    },
+    "jbr0001500": {
+      "first_seen": 1796857431.3142498,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer, Agent Eval Platform",
+      "job_id": "jbr0001500",
+      "url": "https://careers.servicenow.com/jobs/jbr0001500/staff-software-engineer-agent-eval-platform/"
+    },
+    "jbr0001626": {
+      "first_seen": 1796857431.3142505,
+      "posted": "2026-12-09",
+      "title": "Staff Software Engineer_Voice Connectivity",
+      "job_id": "jbr0001626",
+      "url": "https://careers.servicenow.com/jobs/jbr0001626/staff-software-engineer_voice-connectivity/"
+    },
+    "jbr0001971": {
+      "first_seen": 1796857431.3142512,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer-Voice AI Agent Prompting",
+      "job_id": "jbr0001971",
+      "url": "https://careers.servicenow.com/jobs/jbr0001971/senior-staff-software-engineer-voice-ai-agent-prompting/"
+    },
+    "jbr0002185": {
+      "first_seen": 1796857431.3142526,
+      "posted": "2026-12-09",
+      "title": "Staff Data Platform Software Engineer - veza",
+      "job_id": "jbr0002185",
+      "url": "https://careers.servicenow.com/jobs/jbr0002185/staff-data-platform-software-engineer-veza/"
+    },
+    "jbr0001701": {
+      "first_seen": 1796857431.3142533,
+      "posted": "2026-12-09",
+      "title": "Sr. Software Engineer, Fullstack - Moveworks",
+      "job_id": "jbr0001701",
+      "url": "https://careers.servicenow.com/jobs/jbr0001701/sr-software-engineer-fullstack-moveworks/"
+    },
+    "jbr0002244": {
+      "first_seen": 1796857431.314254,
+      "posted": "2026-12-09",
+      "title": "Senior Staff Software Engineer, Integrations (Tech Lead) \u2014 Veza",
+      "job_id": "jbr0002244",
+      "url": "https://careers.servicenow.com/jobs/jbr0002244/senior-staff-software-engineer-integrations-tech-lead-veza/"
+    },
+    "jbr0001242": {
+      "first_seen": 1796857431.3142548,
+      "posted": "2026-12-09",
+      "title": "Sr Software Engineer",
+      "job_id": "jbr0001242",
+      "url": "https://careers.servicenow.com/jobs/jbr0001242/sr-software-engineer/"
+    },
+    "jbr0002230": {
+      "first_seen": 1796857431.314256,
+      "posted": "2026-12-09",
+      "title": "Senior Staff\u00a0Applications\u00a0Development Engineer",
+      "job_id": "jbr0002230",
+      "url": "https://careers.servicenow.com/jobs/jbr0002230/senior-staff-applications-development-engineer/"
     }
   }
 }
